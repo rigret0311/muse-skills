@@ -1,0 +1,1 @@
+{"queries":["example target query one","example target query two",{"page":"https://example.com/some-article/","query":"example target query three"}],"service_account_key":"~/.config/muse-gsc/gsc-reader-key.json","site":"sc-domain:example.com"}

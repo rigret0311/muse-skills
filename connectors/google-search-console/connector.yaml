@@ -1,0 +1,6 @@
+id: "custom.google-search-console"
+title: "Google Search Console"
+description: "Read Google Search Console performance data, URL index status and sitemaps for properties you can access, through the official API at a read-only scope, authenticated with a service account key."
+include_in_prompt: true
+require_auth: true
+aliases: ["GSC", "Search Console", "サーチコンソール"]
